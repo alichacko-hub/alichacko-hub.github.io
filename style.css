@@ -15,10 +15,6 @@ a {text-decoration: none;color:inherit;}
 .display {display:flex; flex-direction: row; justify-content: space-around; align-items: flex-end;}
 .two {display:flex;flex-direction: row; gap: 0.75rem}
 .twochild{display:flex; flex-direction: column; gap:8px}
-@media screen {
-  .two {display: flex; flex-direction: row; gap:1.5rem;
-  }  
-}
 .qdisplay{display:flex; flex-direction: column; align-items: center;}
 .padding {padding: 10px 0px 10px 0px} 
 .abouttext {display:flex; flex-direction: row; justify-content: center; align-items:flex-end ; padding: 0px 150px 10px 125px}
@@ -26,3 +22,18 @@ a {text-decoration: none;color:inherit;}
 .imgpad{padding: 0px 0px 25px 80px}
 .hero-background {
   background: url('./assets/fp1.jpg'); background-repeat: no-repeat;}
+.navbar {display: none; width: 100vw; height: 100vh; position: absolute; top: 0; right: 0; bottom: 0; left: 0; z-index: index 1;}
+.hamburger{color:#000000; font-size: 20px;}
+.hamburger:hover {cursor: pointer;}
+.closex{font: size 40px;color:#000000; position: absolute; top: 20px; right: 20px;}
+.closex:hover {cursor: pointer;}
+@media screen and (min-width:768px) {
+  .two {display: flex; flex-direction: row; gap:1.5rem;
+  }  
+  .navbar {display: block; position: relative; width: auto; height:auto; top: auto; right: auto; bottom: auto; left:auto
+  }
+  .hamburger {display: none;
+  }
+  .closex {display:none;
+  }
+}
